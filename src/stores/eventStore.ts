@@ -1,16 +1,6 @@
 import { defineStore } from 'pinia'
 import { ref, computed } from 'vue'
-import type { BigEvent, Event, TargetDateItem, TargetDateDisplay } from '@/types'
-
-// 默认的目标日期显示选项
-const defaultTargetDateDisplay: TargetDateDisplay = {
-  showYears: false,
-  showMonths: false,
-  showDays: true,
-  showHours: true,
-  showMinutes: true,
-  showSeconds: true
-}
+import type { BigEvent, Event, TargetDateItem } from '@/types'
 
 // 生成唯一ID
 const generateId = (): string => {
